@@ -579,7 +579,7 @@
 			]
 		},
 		{
-			"name": "Cleanup (optional)",
+			"name": "Delete (SQL)",
 			"item": [
 				{
 					"name": "delete book by id",
